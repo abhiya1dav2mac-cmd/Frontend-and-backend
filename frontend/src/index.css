@@ -1,0 +1,30 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+html,body{
+  height: 100%;
+  width: 100%;
+}
+body{
+  background-color: black;
+}
+.books{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+}
+.book{
+  height: 10rem;
+  width: 20rem;
+  background-color: khaki;
+  padding: 40px 70px;
+  border-radius: 29px;
+}
+.book>h2{
+  text-decoration:underline;
+  color: rgb(0, 149, 255);
+}
